@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/offerpulse-x402",
+  "description": "Deterministic Unit Economics, Break-Even ROAS, Value-Stack Bundle Optimizer & Copy Bias Gate with x402 Base USDC billing.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/offerpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://offerpulse.psyverse.fun/mcp"
+    }
+  ]
+}

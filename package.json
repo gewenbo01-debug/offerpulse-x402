@@ -1,0 +1,26 @@
+{
+  "name": "offerpulse-x402",
+  "version": "1.0.0",
+  "description": "Deterministic Offer Math, Break-Even ROAS, Value-Stack Bundle Optimizer & Copy Bias Gate. Free interactive simulator + $0.01 Base USDC x402 API, MCP server & $19 Economics Kit.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "offerpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "unit-economics",
+    "breakeven-roas",
+    "offer-math",
+    "saas-pricing",
+    "ecommerce-margin",
+    "conversion-rate-optimization",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "license": "MIT"
+}
