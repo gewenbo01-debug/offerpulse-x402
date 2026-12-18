@@ -1,5 +1,7 @@
 # OfferPulse x402 · Deterministic Offer Math & Break-Even ROAS Oracle
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-offerpulse-x402-1baf099f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-offerpulse-x402-1baf099f)
+
 Stop burning ad-buying headroom with flat percentage discounts. OfferPulse simulates baseline single-unit economics, flat discounts, value-stacked bundles, SaaS LTV/CAC payback, 5 payment rails (`Base USDC 0%`, `Stripe`, `PayPal`, `Paddle`, `Gumroad`), and scores offer copy (0–100) across 8 conversion biases.
 
 ## Links
