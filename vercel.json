@@ -1,20 +1,200 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/", "destination": "/api/index" },
-    { "source": "/benchmarks/(.*)", "destination": "/api/index" },
-    { "source": "/guides/(.*)", "destination": "/api/index" },
-    { "source": "/report", "destination": "/api/index" },
-    { "source": "/report/(.*)", "destination": "/api/index" },
-    { "source": "/badge.svg", "destination": "/api/index" },
-    { "source": "/api/(.*)", "destination": "/api/index" },
-    { "source": "/mcp", "destination": "/api/index" },
-    { "source": "/.well-known/(.*)", "destination": "/api/index" },
-    { "source": "/openapi.json", "destination": "/api/index" },
-    { "source": "/llms.txt", "destination": "/api/index" },
-    { "source": "/sitemap.xml", "destination": "/api/index" },
-    { "source": "/robots.txt", "destination": "/api/index" },
-    { "source": "/icon.svg", "destination": "/api/index" },
-    { "source": "/og.png", "destination": "/api/index" }
+    {
+      "source": "/.well-known/x402.json",
+      "destination": "/generated/x402-json.json"
+    },
+    {
+      "source": "/.well-known/x402",
+      "destination": "/generated/x402.json"
+    },
+    {
+      "source": "/.well-known/mcp.json",
+      "destination": "/generated/mcp-json.json"
+    },
+    {
+      "source": "/.well-known/agent-card.json",
+      "destination": "/generated/agent-card-json.json"
+    },
+    {
+      "source": "/.well-known/agent.json",
+      "destination": "/generated/agent-json.json"
+    },
+    {
+      "source": "/benchmarks/20-percent-discount-vs-value-bundle-roas",
+      "destination": "/generated/benchmarks/20-percent-discount-vs-value-bundle-roas.html"
+    },
+    {
+      "source": "/benchmarks/shopify-dtc-breakeven-roas-formula",
+      "destination": "/generated/benchmarks/shopify-dtc-breakeven-roas-formula.html"
+    },
+    {
+      "source": "/benchmarks/saas-cac-payback-and-ltv-benchmarks",
+      "destination": "/generated/benchmarks/saas-cac-payback-and-ltv-benchmarks.html"
+    },
+    {
+      "source": "/benchmarks/micro-saas-19-vs-49-pricing-math",
+      "destination": "/generated/benchmarks/micro-saas-19-vs-49-pricing-math.html"
+    },
+    {
+      "source": "/benchmarks/stripe-gumroad-vs-base-usdc-margin",
+      "destination": "/generated/benchmarks/stripe-gumroad-vs-base-usdc-margin.html"
+    },
+    {
+      "source": "/guides/20-percent-discount-vs-value-bundle-roas",
+      "destination": "/generated/guides/20-percent-discount-vs-value-bundle-roas.html"
+    },
+    {
+      "source": "/guides/shopify-dtc-breakeven-roas-formula",
+      "destination": "/generated/guides/shopify-dtc-breakeven-roas-formula.html"
+    },
+    {
+      "source": "/guides/saas-cac-payback-and-ltv-benchmarks",
+      "destination": "/generated/guides/saas-cac-payback-and-ltv-benchmarks.html"
+    },
+    {
+      "source": "/guides/micro-saas-19-vs-49-pricing-math",
+      "destination": "/generated/guides/micro-saas-19-vs-49-pricing-math.html"
+    },
+    {
+      "source": "/guides/stripe-gumroad-vs-base-usdc-margin",
+      "destination": "/generated/guides/stripe-gumroad-vs-base-usdc-margin.html"
+    },
+    {
+      "source": "/benchmarks/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/guides/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/report",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/report/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/badge.svg",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "destination": "/api/index"
+    }
+  ],
+  "buildCommand": "node build-static.mjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/openapi.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/generated/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/icon.svg",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/og.png",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/guides/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/benchmarks/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
   ]
 }
